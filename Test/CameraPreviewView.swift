@@ -17,7 +17,7 @@ struct CameraPreviewView: UIViewRepresentable {
 
         let previewLayer = AVCaptureVideoPreviewLayer(session: session)
         previewLayer.videoGravity = .resizeAspectFill
-        previewLayer.connection?.videoOrientation = .portrait
+        previewLayer.connection?.videoOrientation = .landscapeRight
 
         let skeletonLayer = CAShapeLayer()
         skeletonLayer.strokeColor = UIColor.green.cgColor
@@ -62,6 +62,7 @@ struct CameraPreviewView: UIViewRepresentable {
             path.addLine(to: p2)
         }
 
+        // hi
         line(.leftShoulder, .leftElbow)
         line(.leftElbow, .leftWrist)
         line(.rightShoulder, .rightElbow)
